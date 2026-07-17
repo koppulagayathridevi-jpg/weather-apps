@@ -1,0 +1,83 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,sans-serif;
+}
+
+body{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:linear-gradient(
+    135deg,#4feffe,#00f2fe);
+}
+
+.container{
+    width:90%;
+    max-width:900px;
+}
+
+.search-section{
+    display:flex;
+    gap:10px;
+    margin-bottom:20px;
+}
+
+.search-section input{
+    flex:1;
+    padding:15px;
+    border:none;
+    border-radius:10px;
+}
+
+.search-section button{
+    padding:15px;
+    border:none;
+    border-radius:10px;
+    background:#ff00f2;
+    color:white;
+    cursor:pointer;
+}
+
+.weather-card{
+    background:white;
+    border-radius:20px;
+    padding:30px;
+    text-align:center;
+}
+
+.weather-card img{
+    width:120px;
+}
+
+.details{
+    margin-top:20px;
+    display:grid;
+    grid-template-columns:
+    repeat(auto-fit,minmax(120px,1fr));
+    gap:15px;
+}
+
+.details div{
+    background:#f4f4f4;
+    padding:15px;
+    border-radius:10px;
+}
+
+.history{
+    margin-top:20px;
+    background:white;
+    padding:20px;
+    border-radius:20px;
+}
+
+.history ul{
+    list-style:none;
+}
+
+.history li{
+    padding:8px;
+    cursor:pointer;
+}
